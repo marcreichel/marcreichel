@@ -175,17 +175,17 @@
                         <stop offset="100%" stop-color="#ec4899"/>
                     </linearGradient>
                 </defs>
-                <path d="M0,17.04 C0.32,17.27 1.28,18.14 1.92,18.46 C2.56,18.78 3.21,19.48 3.85,18.95 C4.49,18.42 5.13,15.89 5.77,15.29 C6.41,14.68 7.05,15.3 7.69,15.31 C8.33,15.32 8.97,15.05 9.62,15.36 C10.26,15.66 10.9,17.09 11.54,17.15 C12.18,17.21 12.82,15.85 13.46,15.71 C14.1,15.56 14.74,16.46 15.38,16.27 C16.03,16.07 16.67,14.9 17.31,14.54 C17.95,14.18 18.59,13.71 19.23,14.1 C19.87,14.48 20.51,16.71 21.15,16.87 C21.79,17.04 22.44,15.49 23.08,15.08 C23.72,14.66 24.36,14.35 25,14.38 C25.64,14.4 26.28,15.24 26.92,15.22 C27.56,15.2 28.21,14.23 28.85,14.26 C29.49,14.29 30.13,15.01 30.77,15.38 C31.41,15.75 32.05,16.43 32.69,16.5 C33.33,16.57 33.97,15.39 34.62,15.78 C35.26,16.16 35.9,18.96 36.54,18.81 C37.18,18.66 37.82,15.4 38.46,14.87 C39.1,14.33 39.74,15.7 40.38,15.61 C41.03,15.52 41.67,13.9 42.31,14.33 C42.95,14.76 43.59,17.65 44.23,18.2 C44.87,18.76 45.51,18.28 46.15,17.64 C46.79,17.01 47.44,15.19 48.08,14.4 C48.72,13.61 49.36,12.52 50,12.91 C50.64,13.29 51.28,16.48 51.92,16.73 C52.56,16.99 53.21,14.49 53.85,14.45 C54.49,14.4 55.13,16.14 55.77,16.45 C56.41,16.77 57.05,16.37 57.69,16.34 C58.33,16.3 58.97,16.85 59.62,16.27 C60.26,15.69 60.9,13.94 61.54,12.86 C62.18,11.77 62.82,9.48 63.46,9.75 C64.1,10.03 64.74,13.56 65.38,14.49 C66.03,15.43 66.67,14.73 67.31,15.38 C67.95,16.03 68.59,18.6 69.23,18.39 C69.87,18.18 70.51,15.4 71.15,14.1 C71.79,12.79 72.44,10.75 73.08,10.55 C73.72,10.34 74.36,13.91 75,12.86 C75.64,11.81 76.28,4.11 76.92,4.25 C77.56,4.38 78.21,11.77 78.85,13.68 C79.49,15.59 80.13,15.97 80.77,15.71 C81.41,15.44 82.05,12.6 82.69,12.07 C83.33,11.53 83.97,12.74 84.62,12.49 C85.26,12.23 85.9,10.36 86.54,10.53 C87.18,10.69 87.82,13.05 88.46,13.47 C89.1,13.88 89.74,14.16 90.38,13 C91.03,11.84 91.67,6.37 92.31,6.51 C92.95,6.65 93.59,12.8 94.23,13.84 C94.87,14.88 95.51,12.72 96.15,12.77 C96.79,12.81 97.44,16.22 98.08,14.1 C98.72,11.97 99.68,2.35 100,0 L100,20 L0,20 Z" fill="url(#sparkline-fill)"/>
-                <path d="M0,17.04 C0.32,17.27 1.28,18.14 1.92,18.46 C2.56,18.78 3.21,19.48 3.85,18.95 C4.49,18.42 5.13,15.89 5.77,15.29 C6.41,14.68 7.05,15.3 7.69,15.31 C8.33,15.32 8.97,15.05 9.62,15.36 C10.26,15.66 10.9,17.09 11.54,17.15 C12.18,17.21 12.82,15.85 13.46,15.71 C14.1,15.56 14.74,16.46 15.38,16.27 C16.03,16.07 16.67,14.9 17.31,14.54 C17.95,14.18 18.59,13.71 19.23,14.1 C19.87,14.48 20.51,16.71 21.15,16.87 C21.79,17.04 22.44,15.49 23.08,15.08 C23.72,14.66 24.36,14.35 25,14.38 C25.64,14.4 26.28,15.24 26.92,15.22 C27.56,15.2 28.21,14.23 28.85,14.26 C29.49,14.29 30.13,15.01 30.77,15.38 C31.41,15.75 32.05,16.43 32.69,16.5 C33.33,16.57 33.97,15.39 34.62,15.78 C35.26,16.16 35.9,18.96 36.54,18.81 C37.18,18.66 37.82,15.4 38.46,14.87 C39.1,14.33 39.74,15.7 40.38,15.61 C41.03,15.52 41.67,13.9 42.31,14.33 C42.95,14.76 43.59,17.65 44.23,18.2 C44.87,18.76 45.51,18.28 46.15,17.64 C46.79,17.01 47.44,15.19 48.08,14.4 C48.72,13.61 49.36,12.52 50,12.91 C50.64,13.29 51.28,16.48 51.92,16.73 C52.56,16.99 53.21,14.49 53.85,14.45 C54.49,14.4 55.13,16.14 55.77,16.45 C56.41,16.77 57.05,16.37 57.69,16.34 C58.33,16.3 58.97,16.85 59.62,16.27 C60.26,15.69 60.9,13.94 61.54,12.86 C62.18,11.77 62.82,9.48 63.46,9.75 C64.1,10.03 64.74,13.56 65.38,14.49 C66.03,15.43 66.67,14.73 67.31,15.38 C67.95,16.03 68.59,18.6 69.23,18.39 C69.87,18.18 70.51,15.4 71.15,14.1 C71.79,12.79 72.44,10.75 73.08,10.55 C73.72,10.34 74.36,13.91 75,12.86 C75.64,11.81 76.28,4.11 76.92,4.25 C77.56,4.38 78.21,11.77 78.85,13.68 C79.49,15.59 80.13,15.97 80.77,15.71 C81.41,15.44 82.05,12.6 82.69,12.07 C83.33,11.53 83.97,12.74 84.62,12.49 C85.26,12.23 85.9,10.36 86.54,10.53 C87.18,10.69 87.82,13.05 88.46,13.47 C89.1,13.88 89.74,14.16 90.38,13 C91.03,11.84 91.67,6.37 92.31,6.51 C92.95,6.65 93.59,12.8 94.23,13.84 C94.87,14.88 95.51,12.72 96.15,12.77 C96.79,12.81 97.44,16.22 98.08,14.1 C98.72,11.97 99.68,2.35 100,0" fill="none" stroke="url(#sparkline-stroke)" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" vector-effect="non-scaling-stroke"/>
+                <path d="M0,17.1 C0.32,17.33 1.28,18.18 1.92,18.49 C2.56,18.8 3.21,19.49 3.85,18.97 C4.49,18.45 5.13,15.98 5.77,15.38 C6.41,14.79 7.05,15.39 7.69,15.41 C8.33,15.42 8.97,15.15 9.62,15.45 C10.26,15.75 10.9,17.15 11.54,17.21 C12.18,17.27 12.82,15.94 13.46,15.79 C14.1,15.65 14.74,16.53 15.38,16.34 C16.03,16.15 16.67,15.01 17.31,14.65 C17.95,14.3 18.59,13.84 19.23,14.22 C19.87,14.6 20.51,16.78 21.15,16.94 C21.79,17.1 22.44,15.58 23.08,15.18 C23.72,14.77 24.36,14.47 25,14.49 C25.64,14.51 26.28,15.33 26.92,15.31 C27.56,15.3 28.21,14.35 28.85,14.38 C29.49,14.4 30.13,15.11 30.77,15.47 C31.41,15.84 32.05,16.51 32.69,16.57 C33.33,16.64 33.97,15.49 34.62,15.86 C35.26,16.24 35.9,18.98 36.54,18.83 C37.18,18.69 37.82,15.49 38.46,14.97 C39.1,14.45 39.74,15.79 40.38,15.7 C41.03,15.62 41.67,14.02 42.31,14.45 C42.95,14.87 43.59,17.7 44.23,18.24 C44.87,18.78 45.51,18.31 46.15,17.69 C46.79,17.07 47.44,15.29 48.08,14.51 C48.72,13.74 49.36,12.67 50,13.05 C50.64,13.43 51.28,16.55 51.92,16.8 C52.56,17.05 53.21,14.61 53.85,14.56 C54.49,14.51 55.13,16.22 55.77,16.53 C56.41,16.83 57.05,16.44 57.69,16.41 C58.33,16.38 58.97,16.91 59.62,16.34 C60.26,15.78 60.9,14.07 61.54,13.01 C62.18,11.94 62.82,9.7 63.46,9.97 C64.1,10.23 64.74,13.69 65.38,14.61 C66.03,15.52 66.67,14.84 67.31,15.47 C67.95,16.11 68.59,18.63 69.23,18.42 C69.87,18.21 70.51,15.5 71.15,14.22 C71.79,12.94 72.44,10.94 73.08,10.74 C73.72,10.54 74.36,14.03 75,13.01 C75.64,11.98 76.28,4.44 76.92,4.57 C77.56,4.7 78.21,11.94 78.85,13.81 C79.49,15.68 80.13,16.06 80.77,15.79 C81.41,15.53 82.05,12.75 82.69,12.23 C83.33,11.7 83.97,12.89 84.62,12.64 C85.26,12.39 85.9,10.56 86.54,10.72 C87.18,10.88 87.82,13.2 88.46,13.6 C89.1,14 89.74,14.28 90.38,13.14 C91.03,12.01 91.67,6.65 92.31,6.79 C92.95,6.93 93.59,12.94 94.23,13.97 C94.87,14.99 95.51,12.87 96.15,12.91 C96.79,12.96 97.44,16.37 98.08,14.22 C98.72,12.06 99.68,2.37 100,0 L100,20 L0,20 Z" fill="url(#sparkline-fill)"/>
+                <path d="M0,17.1 C0.32,17.33 1.28,18.18 1.92,18.49 C2.56,18.8 3.21,19.49 3.85,18.97 C4.49,18.45 5.13,15.98 5.77,15.38 C6.41,14.79 7.05,15.39 7.69,15.41 C8.33,15.42 8.97,15.15 9.62,15.45 C10.26,15.75 10.9,17.15 11.54,17.21 C12.18,17.27 12.82,15.94 13.46,15.79 C14.1,15.65 14.74,16.53 15.38,16.34 C16.03,16.15 16.67,15.01 17.31,14.65 C17.95,14.3 18.59,13.84 19.23,14.22 C19.87,14.6 20.51,16.78 21.15,16.94 C21.79,17.1 22.44,15.58 23.08,15.18 C23.72,14.77 24.36,14.47 25,14.49 C25.64,14.51 26.28,15.33 26.92,15.31 C27.56,15.3 28.21,14.35 28.85,14.38 C29.49,14.4 30.13,15.11 30.77,15.47 C31.41,15.84 32.05,16.51 32.69,16.57 C33.33,16.64 33.97,15.49 34.62,15.86 C35.26,16.24 35.9,18.98 36.54,18.83 C37.18,18.69 37.82,15.49 38.46,14.97 C39.1,14.45 39.74,15.79 40.38,15.7 C41.03,15.62 41.67,14.02 42.31,14.45 C42.95,14.87 43.59,17.7 44.23,18.24 C44.87,18.78 45.51,18.31 46.15,17.69 C46.79,17.07 47.44,15.29 48.08,14.51 C48.72,13.74 49.36,12.67 50,13.05 C50.64,13.43 51.28,16.55 51.92,16.8 C52.56,17.05 53.21,14.61 53.85,14.56 C54.49,14.51 55.13,16.22 55.77,16.53 C56.41,16.83 57.05,16.44 57.69,16.41 C58.33,16.38 58.97,16.91 59.62,16.34 C60.26,15.78 60.9,14.07 61.54,13.01 C62.18,11.94 62.82,9.7 63.46,9.97 C64.1,10.23 64.74,13.69 65.38,14.61 C66.03,15.52 66.67,14.84 67.31,15.47 C67.95,16.11 68.59,18.63 69.23,18.42 C69.87,18.21 70.51,15.5 71.15,14.22 C71.79,12.94 72.44,10.94 73.08,10.74 C73.72,10.54 74.36,14.03 75,13.01 C75.64,11.98 76.28,4.44 76.92,4.57 C77.56,4.7 78.21,11.94 78.85,13.81 C79.49,15.68 80.13,16.06 80.77,15.79 C81.41,15.53 82.05,12.75 82.69,12.23 C83.33,11.7 83.97,12.89 84.62,12.64 C85.26,12.39 85.9,10.56 86.54,10.72 C87.18,10.88 87.82,13.2 88.46,13.6 C89.1,14 89.74,14.28 90.38,13.14 C91.03,12.01 91.67,6.65 92.31,6.79 C92.95,6.93 93.59,12.94 94.23,13.97 C94.87,14.99 95.51,12.87 96.15,12.91 C96.79,12.96 97.44,16.37 98.08,14.22 C98.72,12.06 99.68,2.37 100,0" fill="none" stroke="url(#sparkline-stroke)" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" vector-effect="non-scaling-stroke"/>
             </svg>
             <p style="color:var(--muted);font-size:small;margin-top:0.25rem;">Weekly contributions</p>
             <div class="tiles">
-                <div><div class="stat-value">12,882</div><div class="stat-label">Contributions</div></div>
+                <div><div class="stat-value">12,900</div><div class="stat-label">Contributions</div></div>
                 <div><div class="stat-value">77 days 🔥</div><div class="stat-label">Current Streak</div></div>
                 <div><div class="stat-value">195 days</div><div class="stat-label">Longest Streak</div></div>
                 <div><div class="stat-value">367</div><div class="stat-label">Active Days</div></div>
-                <div><div class="stat-value">34.7</div><div class="stat-label">Daily Average</div></div>
-                <div><div class="stat-value">390 <small style="font-size:small;color:var(--muted);">Dec 14</small></div><div class="stat-label">Busiest Day</div></div>
+                <div><div class="stat-value">34.8</div><div class="stat-label">Daily Average</div></div>
+                <div><div class="stat-value">395 <small style="font-size:small;color:var(--muted);">Dec 14</small></div><div class="stat-label">Busiest Day</div></div>
             </div>
             <p style="color:var(--subtle);font-size:small;margin-bottom:2rem;">That's one contribution every 41 minutes, around the clock.</p>
             <h3 class="section-title"><svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor" class="icon" style="margin-right:0.5rem;"><path stroke-linecap="round" stroke-linejoin="round" d="M6.75 3v2.25M17.25 3v2.25M3 18.75V7.5a2.25 2.25 0 012.25-2.25h13.5A2.25 2.25 0 0121 7.5v11.25m-18 0A2.25 2.25 0 005.25 21h13.5A2.25 2.25 0 0021 18.75m-18 0v-7.5A2.25 2.25 0 015.25 9h13.5A2.25 2.25 0 0121 11.25v7.5m-9-6h.008v.008H12v-.008zM12 15h.008v.008H12V15zm0 2.25h.008v.008H12v-.008zM9.75 15h.008v.008H9.75V15zm0 2.25h.008v.008H9.75v-.008zM7.5 15h.008v.008H7.5V15zm0 2.25h.008v.008H7.5v-.008zm6.75-4.5h.008v.008h-.008v-.008zm0 2.25h.008v.008h-.008V15zm0 2.25h.008v.008h-.008v-.008zm2.25-4.5h.008v.008H16.5v-.008zm0 2.25h.008v.008H16.5V15z" /></svg>CONTRIBUTION ACTIVITY PER DAY OF WEEK</h3>
@@ -194,37 +194,37 @@
                 
                     <div style="height:9rem;display:flex;flex-direction:column;align-items:center;justify-content:end;white-space:nowrap;">
                         <div style="font-size:smaller;color:var(--muted);margin-bottom:0.25rem;">1,173</div>
-                        <div style="flex-shrink:0;width:0.5rem;height:2.882063882063882rem;background:#06b6d4;background: linear-gradient(180deg, #22d3ee 0%, #ec4899 100%);border-radius:9999px;"></div>
+                        <div style="flex-shrink:0;width:0.5rem;height:2.8761749080506744rem;background:#06b6d4;background: linear-gradient(180deg, #22d3ee 0%, #ec4899 100%);border-radius:9999px;"></div>
                         <small style="color:var(--muted);margin-top:0.5rem;">Sun</small>
                     </div>
                     <div style="height:9rem;display:flex;flex-direction:column;align-items:center;justify-content:end;white-space:nowrap;">
-                        <div style="font-size:smaller;color:var(--muted);margin-bottom:0.25rem;">2,442</div>
+                        <div style="font-size:smaller;color:var(--muted);margin-bottom:0.25rem;">2,447</div>
                         <div style="flex-shrink:0;width:0.5rem;height:6rem;background:#06b6d4;background: linear-gradient(180deg, #22d3ee 0%, #ec4899 100%);border-radius:9999px;"></div>
                         <small style="color:var(--muted);margin-top:0.5rem;">Mon</small>
                     </div>
                     <div style="height:9rem;display:flex;flex-direction:column;align-items:center;justify-content:end;white-space:nowrap;">
                         <div style="font-size:smaller;color:var(--muted);margin-bottom:0.25rem;">1,913</div>
-                        <div style="flex-shrink:0;width:0.5rem;height:4.7002457002457rem;background:#06b6d4;background: linear-gradient(180deg, #22d3ee 0%, #ec4899 100%);border-radius:9999px;"></div>
+                        <div style="flex-shrink:0;width:0.5rem;height:4.690641601961586rem;background:#06b6d4;background: linear-gradient(180deg, #22d3ee 0%, #ec4899 100%);border-radius:9999px;"></div>
                         <small style="color:var(--muted);margin-top:0.5rem;">Tue</small>
                     </div>
                     <div style="height:9rem;display:flex;flex-direction:column;align-items:center;justify-content:end;white-space:nowrap;">
-                        <div style="font-size:smaller;color:var(--muted);margin-bottom:0.25rem;">1,973</div>
-                        <div style="flex-shrink:0;width:0.5rem;height:4.847665847665848rem;background:#06b6d4;background: linear-gradient(180deg, #22d3ee 0%, #ec4899 100%);border-radius:9999px;"></div>
+                        <div style="font-size:smaller;color:var(--muted);margin-bottom:0.25rem;">1,975</div>
+                        <div style="flex-shrink:0;width:0.5rem;height:4.842664487127094rem;background:#06b6d4;background: linear-gradient(180deg, #22d3ee 0%, #ec4899 100%);border-radius:9999px;"></div>
                         <small style="color:var(--muted);margin-top:0.5rem;">Wed</small>
                     </div>
                     <div style="height:9rem;display:flex;flex-direction:column;align-items:center;justify-content:end;white-space:nowrap;">
                         <div style="font-size:smaller;color:var(--muted);margin-bottom:0.25rem;">1,920</div>
-                        <div style="flex-shrink:0;width:0.5rem;height:4.717444717444717rem;background:#06b6d4;background: linear-gradient(180deg, #22d3ee 0%, #ec4899 100%);border-radius:9999px;"></div>
+                        <div style="flex-shrink:0;width:0.5rem;height:4.707805476093175rem;background:#06b6d4;background: linear-gradient(180deg, #22d3ee 0%, #ec4899 100%);border-radius:9999px;"></div>
                         <small style="color:var(--muted);margin-top:0.5rem;">Thu</small>
                     </div>
                     <div style="height:9rem;display:flex;flex-direction:column;align-items:center;justify-content:end;white-space:nowrap;">
-                        <div style="font-size:smaller;color:var(--muted);margin-bottom:0.25rem;">2,274</div>
-                        <div style="flex-shrink:0;width:0.5rem;height:5.587223587223587rem;background:#06b6d4;background: linear-gradient(180deg, #22d3ee 0%, #ec4899 100%);border-radius:9999px;"></div>
+                        <div style="font-size:smaller;color:var(--muted);margin-bottom:0.25rem;">2,276</div>
+                        <div style="flex-shrink:0;width:0.5rem;height:5.580711074785452rem;background:#06b6d4;background: linear-gradient(180deg, #22d3ee 0%, #ec4899 100%);border-radius:9999px;"></div>
                         <small style="color:var(--muted);margin-top:0.5rem;">Fri</small>
                     </div>
                     <div style="height:9rem;display:flex;flex-direction:column;align-items:center;justify-content:end;white-space:nowrap;">
-                        <div style="font-size:smaller;color:var(--muted);margin-bottom:0.25rem;">1,187</div>
-                        <div style="flex-shrink:0;width:0.5rem;height:2.9164619164619165rem;background:#06b6d4;background: linear-gradient(180deg, #22d3ee 0%, #ec4899 100%);border-radius:9999px;"></div>
+                        <div style="font-size:smaller;color:var(--muted);margin-bottom:0.25rem;">1,196</div>
+                        <div style="flex-shrink:0;width:0.5rem;height:2.9325704944830404rem;background:#06b6d4;background: linear-gradient(180deg, #22d3ee 0%, #ec4899 100%);border-radius:9999px;"></div>
                         <small style="color:var(--muted);margin-top:0.5rem;">Sat</small>
                     </div>
             </div>
@@ -239,7 +239,7 @@
             <div class="tiles" style="grid-template-columns:repeat(2, minmax(0, 1fr));">
                 <div><div class="stat-value">38</div><div class="stat-label">Repositories</div></div>
                 <div><div class="stat-value">835</div><div class="stat-label">Earned Stars</div></div>
-                <div><div class="stat-value">5,112</div><div class="stat-label">Pull Requests</div></div>
+                <div><div class="stat-value">5,113</div><div class="stat-label">Pull Requests</div></div>
                 <div><div class="stat-value">469</div><div class="stat-label">Starred</div></div>
             </div>
             <h3 class="section-title"><svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor" class="icon" style="margin-right:0.5rem;"><path stroke-linecap="round" stroke-linejoin="round" d="M17.25 6.75 22.5 12l-5.25 5.25m-10.5 0L1.5 12l5.25-5.25m7.5-3-4.5 16.5" /></svg>TOP LANGUAGES</h3>
@@ -385,7 +385,7 @@
 	c16.4,0,31.5,9.1,39,23.7l200.2,386.3c5,10,13,20.8,24.2,32.6c11.2,11.8,28.6,17.7,52.2,17.7h246c10.9,0.1,21.3-4.3,28.9-12.1
 	c8.1-8.1,12.1-17.1,12.1-27C2204.5,1259.3,2202.6,1252.4,2198.9,1245z"/>
             </svg>
-            <!-- 2026-12-18T23:27:21.582Z -->
+            <!-- 2026-12-19T04:34:09.830Z -->
         </div>
     </foreignObject>
 </svg>
